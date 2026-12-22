@@ -4,7 +4,7 @@ Utvikler med master i informatikk fra UiO. Jeg bygger AI-verktøy med RAG og LLM
 
 **Prosjekter**
 
-- **Ritmo:** hverdagsapp jeg har bygget og drifter alene. Next.js, FastAPI og Supabase, med over 5 000 automatiske tester (privat kode)
+- **Ritmo:** hverdagsapp jeg utvikler alene, nå i testmiljø. Next.js, FastAPI og Supabase, med over 5 000 automatiske tester (privat kode)
 - **[mcp-konsulent-staffing](https://github.com/TharusanJulian/mcp-konsulent-staffing):** to FastAPI-tjenester i Docker, laget som verktøy for en AI-assistent
 
 **Jobber mest med:** Python, FastAPI, PostgreSQL, React/Next.js, Azure, Docker, Terraform
